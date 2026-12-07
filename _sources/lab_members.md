@@ -143,6 +143,24 @@ I am interested in the (neuro)cognitive and neural underpinnings of antisocial b
 
 ````
 
+## Research assistants
+
+````{card} 
+
+Yves van Haaren
+^^^
+```{figure} _static/images/clara.png
+---
+align: right
+figclass: mugshot
+---
+```
+
+ I am a research assistant supervised by Max Hinne, working on a framework for Bayesian model comparison and model search. As part of my research I help maintain the Bayesian modeling library bamojax. Outside of work, I really enjoy tinkering with servers at home, as well as going for hikes in nature.
+
+
+````
+
 ## MSc students
 
 ````{card} 
