@@ -147,7 +147,7 @@ I am interested in the (neuro)cognitive and neural underpinnings of antisocial b
 
 ````{card} 
 
-Yves van Haaren
+Clara Periago Serrano
 ^^^
 ```{figure} _static/images/clara.png
 ---
