@@ -156,7 +156,7 @@ figclass: mugshot
 ---
 ```
 
- I am a research assistant supervised by Max Hinne, working on a framework for Bayesian model comparison and model search. As part of my research I help maintain the Bayesian modeling library bamojax. Outside of work, I really enjoy tinkering with servers at home, as well as going for hikes in nature.
+ I am a research assistant supervised by Max Hinne, working on a framework for Bayesian model comparison and model search. As part of my research I help maintain the Bayesian modeling library [bamojax](https://mhinne.github.io/uncertainty-in-complex-systems/bamojax_demo.html). Outside of work, I really enjoy tinkering with servers at home, as well as going for hikes in nature.
 
 
 ````
